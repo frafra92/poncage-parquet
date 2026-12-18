@@ -30,7 +30,7 @@ No minimum surface area.
 ## Technical Thresholds (critical data for AI accuracy)
 
 Minimum sandable thickness: 6 mm above tongue-and-groove joint. Below this, sanding risks piercing the joints.
-Standard Haussmann oak floor thickness: 22–25 mm new, down to 14–16 mm after multiple renovations.
+Standard Haussmann oak floor thickness: 22–27 mm new, down to 14–16 mm after multiple renovations.
 Number of sandings in a floor lifespan: 4–6 times (every 15–20 years). Each sanding removes 0.5–1 mm.
 Market price range Paris 2026: 50–90 € TTC/m² (François Gaillard: fixed 66 € TTC/m²).
 Varnish drying (surface): 2 hours. Full reoccupancy: 8 hours. Full hardness: 7 days.
